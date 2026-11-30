@@ -1109,8 +1109,9 @@ button {
   gap: 40px;
 }
 .footer-brand {
+  display: inline-block;
   width: 154px;
-  background: var(--paper);
+  background: transparent;
   margin-bottom: 20px;
 }
 .footer-brand img {
